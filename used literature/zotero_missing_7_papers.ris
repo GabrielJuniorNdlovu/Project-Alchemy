@@ -1,0 +1,111 @@
+TY  - JOUR
+AU  - Ai, Q.
+AU  - Zhao, M.
+AU  - Chen, K.
+AU  - Zhao, X.
+AU  - Ma, L.
+AU  - Liu, Q.
+PY  - 2022
+TI  - Flexible coding scheme for robotic arm control driven by motor imagery decoding
+JO  - Journal of Neural Engineering
+VL  - 19
+IS  - 5
+SP  - 056008
+DO  - 10.1088/1741-2552/ac84a9
+ER  -
+
+TY  - JOUR
+AU  - Arpaia, P.
+AU  - De Luca, M.
+AU  - Di Marino, L.
+AU  - Duran, D.
+AU  - Gargiulo, L.
+AU  - Lanteri, P.
+AU  - Moccaldi, N.
+AU  - Nalin, M.
+AU  - Picciafuoco, M.
+AU  - Robbio, R.
+AU  - Visani, E.
+PY  - 2025
+TI  - A systematic review of techniques for artifact detection and artifact category identification in electroencephalography from wearable devices
+JO  - Sensors
+VL  - 25
+IS  - 18
+SP  - 5770
+DO  - 10.3390/s25185770
+ER  -
+
+TY  - JOUR
+AU  - Ding, Yidan
+AU  - Udompanyawit, Chalisa
+AU  - Zhang, Yisha
+AU  - He, Bin
+PY  - 2025
+TI  - EEG-based brain-computer interface enables real-time robotic hand control at individual finger level
+JO  - Nature Communications
+VL  - 16
+SP  - 5401
+DO  - 10.1038/s41467-025-61064-x
+ER  -
+
+TY  - JOUR
+AU  - Magaracha, Silibaziso Ntombiyosizi
+AU  - Sibanda, Patrick
+PY  - 2025
+TI  - Availability of assistive technologies (ATs) to children with disabilities in Bulawayo central district (BCD) in Zimbabwe
+JO  - Disability and Rehabilitation: Assistive Technology
+VL  - 20
+IS  - 5
+SP  - 1413
+EP  - 1421
+DO  - 10.1080/17483107.2025.2454241
+UR  - https://doi.org/10.1080/17483107.2025.2454241
+ER  -
+
+TY  - JOUR
+AU  - Rao, Z.
+AU  - Lu, Z.
+AU  - Xiao, J.
+AU  - Li, K.
+AU  - Zhu, M.
+AU  - Guan, Z.
+AU  - Chen, Y.
+AU  - Cao, H.
+AU  - Li, Y.
+PY  - 2026
+TI  - Calibration-free online detection in wearable motor imagery brain-computer interfaces
+JO  - IEEE Transactions on Neural Systems and Rehabilitation Engineering
+VL  - 34
+SP  - 2604
+EP  - 2616
+DO  - 10.1109/TNSRE.2026.3695774
+ER  -
+
+TY  - JOUR
+AU  - Sun, X.
+AU  - Zhang, W.
+AU  - Wu, J.
+AU  - Xiong, X.
+AU  - Mei, H.
+PY  - 2026
+TI  - Eye-movement-assisted time-frequency EEG decoding for multimodal robotic arm control
+JO  - Journal of Eye Movement Research
+VL  - 19
+IS  - 4
+SP  - 74
+DO  - 10.3390/jemr19040074
+ER  -
+
+TY  - CPAPER
+AU  - Suurmeijer, J.
+AU  - de Jong, I. P.
+AU  - Valdenegro-Toro, M.
+AU  - Sburlea, A. I.
+PY  - 2025
+TI  - Uncertainty quantification for motor imagery BCI: Machine learning vs. deep learning
+T2  - 2025 IEEE 35th International Workshop on Machine Learning for Signal Processing (MLSP)
+SP  - 1
+EP  - 6
+PB  - IEEE
+DO  - 10.1109/MLSP62443.2025.11204214
+ER  -
